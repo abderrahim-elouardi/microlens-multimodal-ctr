@@ -1,0 +1,14 @@
+pandas
+pyarrow
+numpy
+scikit-learn
+transformers
+open-clip-torch
+Pillow
+pyyaml
+tqdm
+jupyter
+ipykernel
+fuxictr
+torch
+torchvision
