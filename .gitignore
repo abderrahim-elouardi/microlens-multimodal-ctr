@@ -9,3 +9,5 @@ data/processed/*
 data/embeddings/*.npy
 MicroLens_1M_x2.zip
 data/raw
+data/processed_ctr/
+*.pt
